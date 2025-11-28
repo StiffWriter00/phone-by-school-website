@@ -21,7 +21,6 @@ const Index = () => {
         <HowItWorks />
         <ProblemsWeSolve />
         <MissionSection />
-        <ContactForm />
       </main>
       <Footer />
     </div>
